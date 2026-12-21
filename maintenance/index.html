@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0A0C10">
-<title>Monolith Microsystems | Site under update</title>
+<title>Monolith Microsystems | Website offline</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/logo-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,24 +43,10 @@
 
   main { flex: 1; display: flex; align-items: center; padding: 72px 0; }
   .card { max-width: 640px; margin: 0 auto; text-align: center; }
-  .status {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 8px 16px; border: 1px solid rgba(0, 196, 154, 0.3); border-radius: 999px;
-    background: rgba(0, 196, 154, 0.06);
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500;
-    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #00C49A;
-  }
-  .dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #00C49A; }
-  .dot::after {
-    content: ""; position: absolute; inset: 0; border-radius: 50%; background: #00C49A;
-    animation: pulse 2s ease-out infinite;
-  }
-  @keyframes pulse { from { transform: scale(1); opacity: 0.6; } to { transform: scale(3); opacity: 0; } }
   h1 {
-    margin: 28px 0 0; text-wrap: balance; font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+    margin: 0; text-wrap: balance; font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
     font-size: clamp(36px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.01em; color: #fff;
   }
-  p.lead { margin: 20px auto 0; text-wrap: balance; max-width: 520px; font-size: 18px; line-height: 1.65; color: #8A94A6; }
   .rule { width: 48px; height: 2px; margin: 40px auto; background: linear-gradient(90deg, #00C49A, #00E5B5); border: 0; }
   .contact-label {
     font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500;
@@ -81,9 +67,7 @@
     header .wrap { height: 76px; }
     .brand img { width: 48px; height: 48px; }
     main { padding: 56px 0; }
-    p.lead { font-size: 16px; }
   }
-  @media (prefers-reduced-motion: reduce) { .dot::after { animation: none; } }
 </style>
 </head>
 <body>
@@ -99,9 +83,7 @@
 <main>
   <div class="wrap">
     <div class="card">
-      <span class="status"><span class="dot" aria-hidden="true"></span>Site under update</span>
-      <h1>We are refreshing our website.</h1>
-      <p class="lead">A new version will be online shortly. Thank you for your patience.</p>
+      <h1>This website is currently offline.</h1>
       <hr class="rule">
       <div class="contact-label">For enquiries</div>
       <a class="email" href="mailto:milan@monolithms.com">milan@monolithms.com</a>
