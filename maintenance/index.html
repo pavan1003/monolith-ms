@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0C10">
+<title>Monolith Microsystems | Site under update</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/logo-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 45%, rgba(0, 196, 154, 0.08), transparent 70%),
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 56px 56px,
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 56px 56px,
+      #0A0C10;
+    color: #C8D0DC;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  header { border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  header .wrap { height: 88px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 56px; height: 56px; }
+  .brand-name { display: flex; flex-direction: column; line-height: 1; }
+  .brand-name b { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 22px; color: #fff; }
+  .brand-name small {
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500;
+    font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #00C49A; margin-top: 5px;
+  }
+
+  main { flex: 1; display: flex; align-items: center; padding: 72px 0; }
+  .card { max-width: 640px; margin: 0 auto; text-align: center; }
+  .status {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 8px 16px; border: 1px solid rgba(0, 196, 154, 0.3); border-radius: 999px;
+    background: rgba(0, 196, 154, 0.06);
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500;
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #00C49A;
+  }
+  .dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #00C49A; }
+  .dot::after {
+    content: ""; position: absolute; inset: 0; border-radius: 50%; background: #00C49A;
+    animation: pulse 2s ease-out infinite;
+  }
+  @keyframes pulse { from { transform: scale(1); opacity: 0.6; } to { transform: scale(3); opacity: 0; } }
+  h1 {
+    margin: 28px 0 0; text-wrap: balance; font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+    font-size: clamp(36px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.01em; color: #fff;
+  }
+  p.lead { margin: 20px auto 0; text-wrap: balance; max-width: 520px; font-size: 18px; line-height: 1.65; color: #8A94A6; }
+  .rule { width: 48px; height: 2px; margin: 40px auto; background: linear-gradient(90deg, #00C49A, #00E5B5); border: 0; }
+  .contact-label {
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500;
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #5C6678;
+  }
+  a.email {
+    display: inline-block; margin-top: 10px; font-size: 18px; font-weight: 500; color: #fff;
+    text-decoration: none; border-bottom: 1px solid rgba(0, 196, 154, 0.5); padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  a.email:hover, a.email:focus-visible { color: #00E5B5; border-color: #00E5B5; }
+  a.email:focus-visible { outline: 2px solid #00C49A; outline-offset: 4px; border-radius: 2px; }
+
+  footer { border-top: 1px solid rgba(255, 255, 255, 0.08); }
+  footer .wrap { padding-top: 24px; padding-bottom: 24px; font-size: 13px; color: #5C6678; text-align: center; }
+
+  @media (max-width: 600px) {
+    header .wrap { height: 76px; }
+    .brand img { width: 48px; height: 48px; }
+    main { padding: 56px 0; }
+    p.lead { font-size: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .dot::after { animation: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="/logo-icon.svg" alt="" width="56" height="56">
+      <span class="brand-name"><b>Monolith</b><small>Microsystems</small></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="card">
+      <span class="status"><span class="dot" aria-hidden="true"></span>Site under update</span>
+      <h1>We are refreshing our website.</h1>
+      <p class="lead">A new version will be online shortly. Thank you for your patience.</p>
+      <hr class="rule">
+      <div class="contact-label">For enquiries</div>
+      <a class="email" href="mailto:milan@monolithms.com">milan@monolithms.com</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="y">2026</span> Monolith Microsystems</div>
+</footer>
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
